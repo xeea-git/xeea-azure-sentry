@@ -2,7 +2,6 @@
 """
 XEEA Azure Sentry v1.0.0
 A specialized Entra ID (Azure AD) security auditor for identifying high-risk app roles.
-Part of the XEEA Arsenal.
 """
 
 import argparse

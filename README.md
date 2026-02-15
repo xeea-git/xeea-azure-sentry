@@ -2,8 +2,6 @@
 
 **XEEA Azure Sentry** is an offensive security tool designed to identify privilege escalation paths within Microsoft Entra ID (formerly Azure AD) by analyzing Service Principal permissions and App Role assignments.
 
-Inspired by the research of [dirkjanm](https://github.com/dirkjanm) (ROADtools) and [byt3n33dl3](https://github.com/byt3n33dl3) (BlackMarlinExec), this tool focuses on the "Graph API Attack Surface" often overlooked by traditional scanners.
-
 ## ✨ Features
 
 - **Permission Auditing**: Automatically identifies Service Principals with high-risk AppRoles (e.g., `RoleManagement.ReadWrite.Directory`, `AppRoleAssignment.ReadWrite.All`).
@@ -35,8 +33,5 @@ XEEA Azure Sentry flags the following "Critical" permissions:
 - `Group.ReadWrite.All` (Modify sensitive groups)
 - `Application.ReadWrite.All` (Update app credentials)
 
-## 🏴‍☠️ Part of the XEEA Arsenal
-Developed as part of the XEEA Marketing and Security initiative for the SkillKidz ecosystem.
-
 ---
-© 2026 XEEA Security / Megamind Orchestrator
+© 2026 XEEA Security
