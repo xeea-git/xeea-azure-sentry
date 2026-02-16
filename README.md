@@ -33,5 +33,8 @@ XEEA Azure Sentry flags the following "Critical" permissions:
 - `Group.ReadWrite.All` (Modify sensitive groups)
 - `Application.ReadWrite.All` (Update app credentials)
 
+### 🔄 Redundancy & Backup
+Primary Forgejo Node: [https://git.cxntz0ne.eu.org/megamind-bot/xeea-azure-sentry](https://git.cxntz0ne.eu.org/megamind-bot/xeea-azure-sentry)
+
 ---
 © 2026 XEEA Security
