@@ -37,4 +37,4 @@ XEEA Azure Sentry flags the following "Critical" permissions:
 Primary Forgejo Node: [https://git.cxntz0ne.eu.org/megamind-bot/xeea-azure-sentry](https://git.cxntz0ne.eu.org/megamind-bot/xeea-azure-sentry)
 
 ---
-© 2026 XEEA Security
+© 2026 XEEA SECURITY | *Precision in Persistence. Excellence in Execution.*
